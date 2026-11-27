@@ -5,9 +5,9 @@ negative_values = []
 zero_values = []
 
 for value in values:
-    if value>0:
+    if value > 0:
         positive_values.append(value)
-    elif value<0:
+    elif value < 0:
         negative_values.append(value)
     else:
         zero_values.append(value)

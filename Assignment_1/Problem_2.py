@@ -7,9 +7,9 @@ for reading in readings:
     if reading is None:
         continue
     
-    if reading>=0 and reading<=50:
+    if reading >= 0 and reading <= 50:
         valid_readings.append(reading)
-        if reading>30:
+        if reading > 30:
             alerts.append(reading)
     else:
         continue
@@ -17,5 +17,5 @@ for reading in readings:
 average = sum(valid_readings)/len(valid_readings)
 
 print("Clean readings:", valid_readings)
-print("Average:", round(average, 2))
+print(f"Average: {average:.2f}")
 print("Alerts:", alerts)
